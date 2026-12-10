@@ -8,6 +8,7 @@ A collection of agent skills, installable with the [skills.sh](https://skills.sh
 - **mastra-template-code-review**: Review and improve Mastra template code for correctness, teaching clarity, and a usable first run.
 - **sanity-template-publishing**: Enforce title case and matching slug rules when publishing templates to Sanity.
 - **workshop-description-writer**: Write titles and event-page descriptions for Mastra workshops.
+- **write-slides**: Draft slide copy and supporting notes for developer talks and workshops.
 
 ## Installing
 
